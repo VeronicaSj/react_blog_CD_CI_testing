@@ -1,13 +1,13 @@
 {
   "files": {
     "main.css": "/react_blog_CD_CI_testing/static/css/main.619d493b.css",
-    "main.js": "/react_blog_CD_CI_testing/static/js/main.48be559f.js",
+    "main.js": "/react_blog_CD_CI_testing/static/js/main.573ffa36.js",
     "index.html": "/react_blog_CD_CI_testing/index.html",
     "main.619d493b.css.map": "/react_blog_CD_CI_testing/static/css/main.619d493b.css.map",
-    "main.48be559f.js.map": "/react_blog_CD_CI_testing/static/js/main.48be559f.js.map"
+    "main.573ffa36.js.map": "/react_blog_CD_CI_testing/static/js/main.573ffa36.js.map"
   },
   "entrypoints": [
     "static/css/main.619d493b.css",
-    "static/js/main.48be559f.js"
+    "static/js/main.573ffa36.js"
   ]
 }
